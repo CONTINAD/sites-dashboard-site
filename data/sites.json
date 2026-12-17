@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-17 21:39 UTC",
+ "generated": "2026-12-17 21:46 UTC",
  "sites": [
   {
    "id": "reason",
@@ -331,7 +331,7 @@
     "at": "2026-12-17",
     "m": "img/live/swarm-m.webp"
    },
-   "color": "#727349",
+   "color": "#aca46b",
    "logo": "img/logo/swarm.svg",
    "versions": [
     {
@@ -467,7 +467,7 @@
     "at": "2026-12-17",
     "m": "img/live/compute-m.webp"
    },
-   "color": "#87c2f5",
+   "color": "#a5cdef",
    "logo": "img/logo/compute.webp",
    "versions": [
     {
@@ -803,7 +803,7 @@
     "at": "2026-12-17",
     "m": "img/live/widget-m.webp"
    },
-   "color": "#666d97",
+   "color": "#3b4374",
    "logo": "img/logo/widget.svg",
    "versions": [
     {
@@ -913,7 +913,7 @@
     "at": "2026-12-17",
     "m": "img/live/babycate-m.webp"
    },
-   "color": "#c9ab70",
+   "color": "#c9ab71",
    "logo": "img/logo/babycate.webp",
    "versions": [
     {
@@ -951,7 +951,7 @@
     "at": "2026-12-17",
     "m": "img/live/albinomas-m.webp"
    },
-   "color": "#512419",
+   "color": "#532619",
    "logo": "img/logo/albinomas.webp",
    "versions": [
     {
@@ -1327,7 +1327,7 @@
     "at": "2026-12-17",
     "m": "img/live/moves-m.webp"
    },
-   "color": "#222ddd",
+   "color": "#2b36eb",
    "logo": null,
    "versions": [
     {
@@ -1403,7 +1403,7 @@
     "at": "2026-12-17",
     "m": "img/live/lottoblock-m.webp"
    },
-   "color": "#362715",
+   "color": "#372814",
    "logo": "img/logo/lottoblock.webp",
    "versions": [
     {
@@ -1479,7 +1479,7 @@
     "at": "2026-12-17",
     "m": "img/live/clipfarm-m.webp"
    },
-   "color": "#372520",
+   "color": "#3c2823",
    "logo": "img/logo/clipfarm.svg",
    "versions": [
     {
@@ -1517,7 +1517,7 @@
     "at": "2026-12-17",
     "m": "img/live/stunt-m.webp"
    },
-   "color": "#0f2d3b",
+   "color": "#0f2d3a",
    "logo": null,
    "versions": [
     {
@@ -1593,7 +1593,7 @@
     "at": "2026-12-17",
     "m": "img/live/patron-m.webp"
    },
-   "color": "#94bee8",
+   "color": "#a5c8e6",
    "logo": "img/logo/patron.svg",
    "versions": [
     {
