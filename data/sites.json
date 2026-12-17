@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-17 20:32 UTC",
+ "generated": "2026-12-17 20:42 UTC",
  "sites": [
   {
    "id": "reason",
@@ -16,7 +16,7 @@
     "at": "2026-12-17",
     "m": "img/live/reason-m.webp"
    },
-   "color": "#2a44d4",
+   "color": "#8a8f98",
    "logo": "img/logo/reason.webp",
    "versions": [
     {
@@ -41,7 +41,7 @@
      "label": "v1",
      "title": "Dial landing, final pass",
      "branch": "main",
-     "status": "preview",
+     "status": "retired",
      "changed": "Rounds 2-4: photos settled to one field, composer in the fold, uniform reasons grid, empty-state receipts.",
      "feedback": "this is not what a meme coin website would look like",
      "preview": "https://continad.github.io/reason-site/",
@@ -56,16 +56,19 @@
     {
      "id": "v2",
      "label": "v2",
-     "title": "Live coin board (in progress)",
+     "title": "Real launchpad app",
      "branch": "",
-     "status": "in progress",
-     "changed": "Rebuild as a real app on React + Tailwind: live coin board, PFPs, tickers, one Launch a coin button. Blanda.fun level.",
+     "status": "preview",
+     "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
      "feedback": "blanda.fun is what a launchpad looks like",
-     "preview": "",
+     "preview": "https://continad.github.io/reason-site/",
      "commit": "",
      "date": "2026-12-17",
      "commitMsg": "",
-     "shots": {}
+     "shots": {
+      "d": "img/v/reason-v2-d.webp",
+      "m": "img/v/reason-v2-m.webp"
+     }
     }
    ],
    "latest": "2026-12-17"
@@ -136,6 +139,23 @@
      "shots": {
       "d": "img/v/open-v3-d.webp",
       "m": "img/v/open-v3-m.webp"
+     }
+    },
+    {
+     "id": "v4",
+     "label": "v4",
+     "title": "After-hours stock board",
+     "branch": "app-v4",
+     "status": "ready",
+     "changed": "Live after-hours stock board with a logo hero, real-company ranking, live movers cluster.",
+     "feedback": "",
+     "preview": "",
+     "commit": "3690c78",
+     "date": "2026-12-17",
+     "commitMsg": "app-v4 round 2: real-company ranking, live movers cluster, dark 404",
+     "shots": {
+      "d": "img/v/open-v4-d.webp",
+      "m": "img/v/open-v4-m.webp"
      }
     }
    ],
@@ -214,7 +234,7 @@
      "label": "app v2",
      "title": "App restyled to the landing",
      "branch": "app-v2",
-     "status": "LIVE",
+     "status": "retired",
      "changed": "The app in the landing's look: bench grey, Spline Sans, card renders, quote locks the buy pickers.",
      "feedback": "",
      "preview": "",
@@ -282,8 +302,8 @@
      "label": "app v3",
      "title": "App on the black field",
      "branch": "app-dark",
-     "status": "preview",
-     "changed": "The app moved to the same black field as the landing. Merged to main 12-17.",
+     "status": "LIVE",
+     "changed": "The app moved to the same black field as the landing. Live on usevram.fun.",
      "feedback": "",
      "preview": "",
      "commit": "e04658c",
@@ -412,9 +432,26 @@
       "d": "img/v/swarm-upgrade-1217-d.webp",
       "m": "img/v/swarm-upgrade-1217-m.webp"
      }
+    },
+    {
+     "id": "dark-1217",
+     "label": "v2.2",
+     "title": "Dark field",
+     "branch": "dark-1217",
+     "status": "ready",
+     "changed": "The live honeycomb site on a dark field, 404 and app pages included.",
+     "feedback": "",
+     "preview": "",
+     "commit": "3158004",
+     "date": "2026-12-17",
+     "commitMsg": "404: second heading line visible",
+     "shots": {
+      "d": "img/v/swarm-dark-1217-d.webp",
+      "m": "img/v/swarm-dark-1217-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "id": "compute",
@@ -518,9 +555,26 @@
       "d": "img/v/compute-v2-d.webp",
       "m": "img/v/compute-v2-m.webp"
      }
+    },
+    {
+     "id": "dark-1217",
+     "label": "v2.1",
+     "title": "Dark field",
+     "branch": "dark-1217",
+     "status": "ready",
+     "changed": "The VRAM black-field recipe on /, /app and /receipts.",
+     "feedback": "",
+     "preview": "",
+     "commit": "f98c9aa",
+     "date": "2026-12-17",
+     "commitMsg": "Compute dark field (Cache 12-17): VRAM black-field recipe on /, /app, /receipts",
+     "shots": {
+      "d": "img/v/compute-dark-1217-d.webp",
+      "m": "img/v/compute-dark-1217-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "id": "even",
@@ -589,9 +643,26 @@
       "d": "img/v/even-upgrade-1217-d.webp",
       "m": "img/v/even-upgrade-1217-m.webp"
      }
+    },
+    {
+     "id": "dark-1217",
+     "label": "v2.2",
+     "title": "Dark field",
+     "branch": "dark-1217",
+     "status": "ready",
+     "changed": "Paper sections go near-black; green stays for the hero, the press and the end.",
+     "feedback": "",
+     "preview": "",
+     "commit": "c16fb66",
+     "date": "2026-12-17",
+     "commitMsg": "EVEN dark field: paper sections, compare and beat go near-black, green stays for hero, press and end",
+     "shots": {
+      "d": "img/v/even-dark-1217-d.webp",
+      "m": "img/v/even-dark-1217-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-16"
+   "latest": "2026-12-17"
   },
   {
    "id": "train",
@@ -625,6 +696,23 @@
      "shots": {
       "d": "img/v/train-v1-d.webp",
       "m": "img/v/train-v1-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Plain-English redo",
+     "branch": "clear-1217",
+     "status": "ready",
+     "changed": "Plain-English redo on a dark field. The hero is the model's writing at the start next to now.",
+     "feedback": "",
+     "preview": "",
+     "commit": "79f24fd",
+     "date": "2026-12-17",
+     "commitMsg": "TRAIN clear-1217 round 3: start-vs-now is the hero moment, chart milestones",
+     "shots": {
+      "d": "img/v/train-v2-d.webp",
+      "m": "img/v/train-v2-m.webp"
      }
     }
    ],
@@ -680,6 +768,23 @@
       "d": "img/v/slice-v1-d.webp",
       "m": "img/v/slice-v1-m.webp"
      }
+    },
+    {
+     "id": "dark-1217",
+     "label": "v1.1",
+     "title": "Dark field",
+     "branch": "dark-1217",
+     "status": "ready",
+     "changed": "Dark field on every page: landing, app, receipts and 404.",
+     "feedback": "",
+     "preview": "",
+     "commit": "2a5905e",
+     "date": "2026-12-17",
+     "commitMsg": "SLICE dark field on every page (landing, app, receipts, 404)",
+     "shots": {
+      "d": "img/v/slice-dark-1217-d.webp",
+      "m": "img/v/slice-dark-1217-m.webp"
+     }
     }
    ],
    "latest": "2026-12-17"
@@ -734,6 +839,23 @@
       "d": "img/v/widget-polish-1217-d.webp",
       "m": "img/v/widget-polish-1217-m.webp",
       "fromLive": true
+     }
+    },
+    {
+     "id": "v1.2",
+     "label": "v1.2",
+     "title": "Example wallet hero",
+     "branch": "polish-1217",
+     "status": "ready",
+     "changed": "Dark field, an example wallet in the hero first, Try chips, a top-mover widget, fuller ticker.",
+     "feedback": "",
+     "preview": "",
+     "commit": "92ef019",
+     "date": "2026-12-17",
+     "commitMsg": "Polish: dark field, example wallet first, Try chips, top-mover widget, fuller ticker",
+     "shots": {
+      "d": "img/v/widget-v1.2-d.webp",
+      "m": "img/v/widget-v1.2-m.webp"
      }
     }
    ],
