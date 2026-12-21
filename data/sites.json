@@ -1,166 +1,7 @@
 {
  "owner": "Cache",
- "generated": "2026-12-17 21:46 UTC",
+ "generated": "2026-12-21 05:45 UTC",
  "sites": [
-  {
-   "id": "reason",
-   "name": "REASON",
-   "ticker": "",
-   "ring": "active",
-   "status": "preview",
-   "pitch": "Launchpad where every coin picks what its fees do with a dial.",
-   "domain": "",
-   "preview": "https://continad.github.io/reason-site/",
-   "live": {
-    "d": "img/live/reason-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/reason-m.webp"
-   },
-   "color": "#8a8f98",
-   "logo": "img/logo/reason.webp",
-   "versions": [
-    {
-     "id": "v1-r1",
-     "label": "v1 r1",
-     "title": "Cobalt dial landing",
-     "branch": "",
-     "status": "retired",
-     "changed": "First build: cobalt dial hero with a rotating photographed knob, composer, reasons bento, story, rules, board.",
-     "feedback": "",
-     "preview": "",
-     "commit": "6a95cd8",
-     "date": "2026-12-17",
-     "commitMsg": "REASON landing r1: cobalt dial hero with rotating photographed knob, composer, reasons bento, story, rules, board",
-     "shots": {
-      "d": "img/v/reason-v1-r1-d.webp",
-      "m": "img/v/reason-v1-r1-m.webp"
-     }
-    },
-    {
-     "id": "v1",
-     "label": "v1",
-     "title": "Dial landing, final pass",
-     "branch": "main",
-     "status": "retired",
-     "changed": "Rounds 2-4: photos settled to one field, composer in the fold, uniform reasons grid, empty-state receipts.",
-     "feedback": "this is not what a meme coin website would look like",
-     "preview": "https://continad.github.io/reason-site/",
-     "commit": "99765c2",
-     "date": "2026-12-17",
-     "commitMsg": "Final pass: settle every photo to the exact field (no hard shadow edges), objects 1.3x on one baseline, empty-state receipt rows, sized story window, active dia",
-     "shots": {
-      "d": "img/v/reason-v1-d.webp",
-      "m": "img/v/reason-v1-m.webp"
-     }
-    },
-    {
-     "id": "v2",
-     "label": "v2",
-     "title": "Real launchpad app",
-     "branch": "",
-     "status": "preview",
-     "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
-     "feedback": "blanda.fun is what a launchpad looks like",
-     "preview": "https://continad.github.io/reason-site/",
-     "commit": "",
-     "date": "2026-12-17",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/reason-v2-d.webp",
-      "m": "img/v/reason-v2-m.webp"
-     }
-    }
-   ],
-   "latest": "2026-12-17"
-  },
-  {
-   "id": "open",
-   "name": "OPEN",
-   "ticker": "$OPEN",
-   "ring": "active",
-   "status": "LIVE",
-   "pitch": "Every on-chain version of a stock against its real price, live after the 4:00 bell.",
-   "domain": "alwaysopen.fun",
-   "preview": "",
-   "live": {
-    "d": "img/live/open-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/open-m.webp"
-   },
-   "color": "#8a8f98",
-   "logo": "img/logo/open.svg",
-   "versions": [
-    {
-     "id": "v1",
-     "label": "v1",
-     "title": "Initial build",
-     "branch": "",
-     "status": "retired",
-     "changed": "Light app: dial, heat cells, venue board, drawer per stock.",
-     "feedback": "",
-     "preview": "",
-     "commit": "9400905",
-     "date": "2026-12-16",
-     "commitMsg": "Initial build",
-     "shots": {
-      "d": "img/v/open-v1-d.webp",
-      "m": "img/v/open-v1-m.webp"
-     }
-    },
-    {
-     "id": "v2",
-     "label": "v2",
-     "title": "app-v4, five critic rounds",
-     "branch": "app-v4",
-     "status": "retired",
-     "changed": "Honest drawer rows, live KPIs, decision card, dial in the chart's colours, loading and error states.",
-     "feedback": "",
-     "preview": "",
-     "commit": "84b8879",
-     "date": "2026-12-17",
-     "commitMsg": "Drawer: no repeated quiet age, age on its own line; level-with-reference wording; flagged rows stay on one line",
-     "shots": {
-      "d": "img/v/open-v2-d.webp",
-      "m": "img/v/open-v2-m.webp"
-     }
-    },
-    {
-     "id": "v3",
-     "label": "v3",
-     "title": "Night tower (dark)",
-     "branch": "night-v3",
-     "status": "rejected",
-     "changed": "Dark rebuild: a tower whose windows light up with live volume, follows New York time.",
-     "feedback": "looks shittier ... it just looks like AI slop",
-     "preview": "",
-     "commit": "c69d813",
-     "date": "2026-12-17",
-     "commitMsg": "Night v3 round 5: viewport phone check, no clipped tags, short screens",
-     "shots": {
-      "d": "img/v/open-v3-d.webp",
-      "m": "img/v/open-v3-m.webp"
-     }
-    },
-    {
-     "id": "v4",
-     "label": "v4",
-     "title": "After-hours stock board",
-     "branch": "app-v4",
-     "status": "LIVE",
-     "changed": "Live after-hours stock board with a logo hero, real-company ranking, live movers cluster.",
-     "feedback": "",
-     "preview": "",
-     "commit": "3690c78",
-     "date": "2026-12-17",
-     "commitMsg": "app-v4 round 2: real-company ranking, live movers cluster, dark 404",
-     "shots": {
-      "d": "img/v/open-v4-d.webp",
-      "m": "img/v/open-v4-m.webp"
-     }
-    }
-   ],
-   "latest": "2026-12-17"
-  },
   {
    "id": "vram",
    "name": "VRAM",
@@ -172,11 +13,13 @@
    "preview": "",
    "live": {
     "d": "img/live/vram-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/vram-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/vram-m.webp",
+    "f": "img/live/vram-f.webp",
+    "fh": 4561
    },
    "color": "#8a8f98",
-   "logo": "img/logo/vram.svg",
+   "logo": "img/logo/vram.webp",
    "versions": [
     {
      "id": "v1",
@@ -285,7 +128,7 @@
      "label": "v2.2",
      "title": "Black field",
      "branch": "bg-dark",
-     "status": "LIVE",
+     "status": "retired",
      "changed": "The liked v2 landing on a black field with the light hardware popping. Only the field changed.",
      "feedback": "OK'd on 12-17",
      "preview": "",
@@ -313,9 +156,224 @@
       "d": "img/v/vram-app-dark-d.webp",
       "m": "img/v/vram-app-dark-m.webp"
      }
+    },
+    {
+     "id": "pearl",
+     "label": "v2.3",
+     "title": "Pearl and sky, with the V logo",
+     "branch": "",
+     "status": "LIVE",
+     "changed": "Cache's own V logo, light pearl and sky retint of the landing.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-18",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/vram-pearl-d.webp",
+      "fromLive": true,
+      "m": "img/v/vram-pearl-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
+  },
+  {
+   "id": "compute",
+   "name": "Compute",
+   "ticker": "$COMPUTE",
+   "ring": "active",
+   "status": "LIVE",
+   "pitch": "Every 5 minutes fees are claimed and split into AI credits for holders.",
+   "domain": "usecompute.cloud",
+   "preview": "",
+   "live": {
+    "d": "img/live/compute-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/compute-m.webp",
+    "f": "img/live/compute-f.webp",
+    "fh": 2494
+   },
+   "color": "#8bc5f5",
+   "logo": "img/logo/compute.webp",
+   "versions": [
+    {
+     "id": "v5",
+     "label": "v5",
+     "title": "Dark brutalist",
+     "branch": "",
+     "status": "rejected",
+     "changed": "Full-bleed dark AI photos, condensed brutalist type.",
+     "feedback": "AI sloth",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-14",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/compute-v5-d.webp",
+      "m": "img/v/compute-v5-m.webp"
+     }
+    },
+    {
+     "id": "v6",
+     "label": "v6",
+     "title": "Sky-blue chip",
+     "branch": "",
+     "status": "retired",
+     "changed": "Sky-blue world, one inflatable white chip mascot in five poses, the product in a phone.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-14",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/compute-v6-d.webp",
+      "m": "img/v/compute-v6-m.webp"
+     }
+    },
+    {
+     "id": "pages",
+     "label": "v8",
+     "title": "Static site on Pages",
+     "branch": "",
+     "status": "retired",
+     "changed": "The last static build before the Railway app.",
+     "feedback": "",
+     "preview": "https://continad.github.io/compute-site/",
+     "commit": "",
+     "date": "2026-12-14",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/compute-pages-d.webp",
+      "fromLive": true,
+      "m": "img/v/compute-pages-m.webp"
+     }
+    },
+    {
+     "id": "v1-app",
+     "label": "app",
+     "title": "Railway app + design pass",
+     "branch": "",
+     "status": "retired",
+     "changed": "Claim and split every 5 min, /app studio with credits panel, /receipts ledger.",
+     "feedback": "",
+     "preview": "",
+     "commit": "3f5e471",
+     "date": "2026-12-15",
+     "commitMsg": "Design pass: /app as a working studio with a sky credits panel and rolling digits; /receipts as a fee-to-credit flow with a ledger; landing pool as one hairline",
+     "shots": {
+      "d": "img/v/compute-v1-app-d.webp",
+      "m": "img/v/compute-v1-app-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "The five-minute dial",
+     "branch": "site-v2",
+     "status": "retired",
+     "changed": "Landing rebuilt around a five-minute dial; /app and /receipts restyled to match.",
+     "feedback": "amazing good shit u push all",
+     "preview": "",
+     "commit": "21110cf",
+     "date": "2026-12-16",
+     "commitMsg": "Landing v2 r2: critic fixes, app and receipts in the landing's language",
+     "shots": {
+      "d": "img/v/compute-v2-d.webp",
+      "m": "img/v/compute-v2-m.webp"
+     }
+    },
+    {
+     "id": "dark-1217",
+     "label": "v2.1",
+     "title": "Dark field",
+     "branch": "dark-1217",
+     "status": "LIVE",
+     "changed": "The VRAM black-field recipe on /, /app and /receipts.",
+     "feedback": "",
+     "preview": "",
+     "commit": "f98c9aa",
+     "date": "2026-12-17",
+     "commitMsg": "Compute dark field (Cache 12-17): VRAM black-field recipe on /, /app, /receipts",
+     "shots": {
+      "d": "img/v/compute-dark-1217-d.webp",
+      "m": "img/v/compute-dark-1217-m.webp"
+     }
+    },
+    {
+     "id": "v3",
+     "label": "v3",
+     "title": "Your bag makes pictures",
+     "branch": "",
+     "status": "preview",
+     "changed": "A share slider fills a wall of pictures. Preview only, the live site is untouched.",
+     "feedback": "",
+     "preview": "https://continad.github.io/compute-v3-site/",
+     "commit": "",
+     "date": "2026-12-20",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/compute-v3-d.webp",
+      "fromLive": true,
+      "m": "img/v/compute-v3-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-20"
+  },
+  {
+   "id": "corvin",
+   "name": "Corvin",
+   "ticker": "$CORVIN",
+   "ring": "active",
+   "status": "LIVE",
+   "pitch": "An AI agent that scores every coin in your Solana wallet and warns you when the dev sells.",
+   "domain": "corvinagent.fun",
+   "preview": "",
+   "live": {
+    "d": "img/live/corvin-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/corvin-m.webp",
+    "f": "img/live/corvin-f.webp",
+    "fh": 5500
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/corvin.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Launch site",
+     "branch": "main",
+     "status": "retired",
+     "changed": "X button in the nav, Follow on X by the CA, CA reveals itself when the curve exists.",
+     "feedback": "don't worry about it",
+     "preview": "",
+     "commit": "004f584",
+     "date": "2026-12-16",
+     "commitMsg": "X button in the nav, Follow on X by the CA, handle in the footer",
+     "shots": {}
+    },
+    {
+     "id": "paper",
+     "label": "v2",
+     "title": "Paper and visor rebrand",
+     "branch": "",
+     "status": "LIVE",
+     "changed": "Rebrand on paper with the visor mark. Launched 2026-12-17, fees auto-claimed every 5 minutes.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-18",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/corvin-paper-d.webp",
+      "fromLive": true,
+      "m": "img/v/corvin-paper-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-18"
   },
   {
    "id": "swarm",
@@ -328,10 +386,12 @@
    "preview": "",
    "live": {
     "d": "img/live/swarm-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/swarm-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/swarm-m.webp",
+    "f": "img/live/swarm-f.webp",
+    "fh": 4656
    },
-   "color": "#aca46b",
+   "color": "#d0b77e",
    "logo": "img/logo/swarm.svg",
    "versions": [
     {
@@ -454,123 +514,90 @@
    "latest": "2026-12-17"
   },
   {
-   "id": "compute",
-   "name": "Compute",
-   "ticker": "$COMPUTE",
+   "id": "open",
+   "name": "OPEN",
+   "ticker": "$OPEN",
    "ring": "active",
    "status": "LIVE",
-   "pitch": "Every 5 minutes fees are claimed and split into AI credits for holders.",
-   "domain": "usecompute.cloud",
+   "pitch": "Every on-chain version of a stock against its real price, live after the 4:00 bell.",
+   "domain": "alwaysopen.fun",
    "preview": "",
    "live": {
-    "d": "img/live/compute-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/compute-m.webp"
+    "d": "img/live/open-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/open-m.webp",
+    "f": "img/live/open-f.webp",
+    "fh": 3271
    },
-   "color": "#a5cdef",
-   "logo": "img/logo/compute.webp",
+   "color": "#8a8f98",
+   "logo": "img/logo/open.svg",
    "versions": [
     {
-     "id": "v5",
-     "label": "v5",
-     "title": "Dark brutalist",
-     "branch": "",
-     "status": "rejected",
-     "changed": "Full-bleed dark AI photos, condensed brutalist type.",
-     "feedback": "AI sloth",
-     "preview": "",
-     "commit": "",
-     "date": "2026-12-14",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/compute-v5-d.webp",
-      "m": "img/v/compute-v5-m.webp"
-     }
-    },
-    {
-     "id": "v6",
-     "label": "v6",
-     "title": "Sky-blue chip",
+     "id": "v1",
+     "label": "v1",
+     "title": "Initial build",
      "branch": "",
      "status": "retired",
-     "changed": "Sky-blue world, one inflatable white chip mascot in five poses, the product in a phone.",
+     "changed": "Light app: dial, heat cells, venue board, drawer per stock.",
      "feedback": "",
      "preview": "",
-     "commit": "",
-     "date": "2026-12-14",
-     "commitMsg": "",
+     "commit": "9400905",
+     "date": "2026-12-16",
+     "commitMsg": "Initial build",
      "shots": {
-      "d": "img/v/compute-v6-d.webp",
-      "m": "img/v/compute-v6-m.webp"
-     }
-    },
-    {
-     "id": "pages",
-     "label": "v8",
-     "title": "Static site on Pages",
-     "branch": "",
-     "status": "retired",
-     "changed": "The last static build before the Railway app.",
-     "feedback": "",
-     "preview": "https://continad.github.io/compute-site/",
-     "commit": "",
-     "date": "2026-12-14",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/compute-pages-d.webp",
-      "fromLive": true,
-      "m": "img/v/compute-pages-m.webp"
-     }
-    },
-    {
-     "id": "v1-app",
-     "label": "app",
-     "title": "Railway app + design pass",
-     "branch": "",
-     "status": "retired",
-     "changed": "Claim and split every 5 min, /app studio with credits panel, /receipts ledger.",
-     "feedback": "",
-     "preview": "",
-     "commit": "3f5e471",
-     "date": "2026-12-15",
-     "commitMsg": "Design pass: /app as a working studio with a sky credits panel and rolling digits; /receipts as a fee-to-credit flow with a ledger; landing pool as one hairline",
-     "shots": {
-      "d": "img/v/compute-v1-app-d.webp",
-      "m": "img/v/compute-v1-app-m.webp"
+      "d": "img/v/open-v1-d.webp",
+      "m": "img/v/open-v1-m.webp"
      }
     },
     {
      "id": "v2",
      "label": "v2",
-     "title": "The five-minute dial",
-     "branch": "site-v2",
+     "title": "app-v4, five critic rounds",
+     "branch": "app-v4",
      "status": "retired",
-     "changed": "Landing rebuilt around a five-minute dial; /app and /receipts restyled to match.",
-     "feedback": "amazing good shit u push all",
+     "changed": "Honest drawer rows, live KPIs, decision card, dial in the chart's colours, loading and error states.",
+     "feedback": "",
      "preview": "",
-     "commit": "21110cf",
-     "date": "2026-12-16",
-     "commitMsg": "Landing v2 r2: critic fixes, app and receipts in the landing's language",
+     "commit": "84b8879",
+     "date": "2026-12-17",
+     "commitMsg": "Drawer: no repeated quiet age, age on its own line; level-with-reference wording; flagged rows stay on one line",
      "shots": {
-      "d": "img/v/compute-v2-d.webp",
-      "m": "img/v/compute-v2-m.webp"
+      "d": "img/v/open-v2-d.webp",
+      "m": "img/v/open-v2-m.webp"
      }
     },
     {
-     "id": "dark-1217",
-     "label": "v2.1",
-     "title": "Dark field",
-     "branch": "dark-1217",
+     "id": "v3",
+     "label": "v3",
+     "title": "Night tower (dark)",
+     "branch": "night-v3",
+     "status": "rejected",
+     "changed": "Dark rebuild: a tower whose windows light up with live volume, follows New York time.",
+     "feedback": "looks shittier ... it just looks like AI slop",
+     "preview": "",
+     "commit": "c69d813",
+     "date": "2026-12-17",
+     "commitMsg": "Night v3 round 5: viewport phone check, no clipped tags, short screens",
+     "shots": {
+      "d": "img/v/open-v3-d.webp",
+      "m": "img/v/open-v3-m.webp"
+     }
+    },
+    {
+     "id": "v4",
+     "label": "v4",
+     "title": "After-hours stock board",
+     "branch": "app-v4",
      "status": "LIVE",
-     "changed": "The VRAM black-field recipe on /, /app and /receipts.",
+     "changed": "Live after-hours stock board with a logo hero, real-company ranking, live movers cluster.",
      "feedback": "",
      "preview": "",
-     "commit": "f98c9aa",
+     "commit": "3690c78",
      "date": "2026-12-17",
-     "commitMsg": "Compute dark field (Cache 12-17): VRAM black-field recipe on /, /app, /receipts",
+     "commitMsg": "app-v4 round 2: real-company ranking, live movers cluster, dark 404",
      "shots": {
-      "d": "img/v/compute-dark-1217-d.webp",
-      "m": "img/v/compute-dark-1217-m.webp"
+      "d": "img/v/open-v4-d.webp",
+      "m": "img/v/open-v4-m.webp"
      }
     }
    ],
@@ -587,8 +614,10 @@
    "preview": "",
    "live": {
     "d": "img/live/even-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/even-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/even-m.webp",
+    "f": "img/live/even-f.webp",
+    "fh": 5500
    },
    "color": "#16804b",
    "logo": "img/logo/even.webp",
@@ -675,8 +704,10 @@
    "preview": "",
    "live": {
     "d": "img/live/train-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/train-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/train-m.webp",
+    "f": "img/live/train-f.webp",
+    "fh": 3322
    },
    "color": "#8a8f98",
    "logo": "img/logo/train.svg",
@@ -729,8 +760,10 @@
    "preview": "",
    "live": {
     "d": "img/live/slice-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/slice-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/slice-m.webp",
+    "f": "img/live/slice-f.webp",
+    "fh": 3320
    },
    "color": "#8a8f98",
    "logo": "img/logo/slice.webp",
@@ -800,10 +833,12 @@
    "preview": "",
    "live": {
     "d": "img/live/widget-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/widget-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/widget-m.webp",
+    "f": "img/live/widget-f.webp",
+    "fh": 4623
    },
-   "color": "#3b4374",
+   "color": "#3a4ab4",
    "logo": "img/logo/widget.svg",
    "versions": [
     {
@@ -862,58 +897,22 @@
    "latest": "2026-12-17"
   },
   {
-   "id": "corvin",
-   "name": "Corvin",
-   "ticker": "$CORVIN",
-   "ring": "archive",
-   "status": "done",
-   "pitch": "Launched 12-17. Frozen: changes only when Cache asks. Fees auto-claim every 5 min.",
-   "domain": "corvinagent.fun",
-   "preview": "",
-   "live": {
-    "d": "img/live/corvin-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/corvin-m.webp"
-   },
-   "color": "#8a8f98",
-   "logo": null,
-   "versions": [
-    {
-     "id": "v1",
-     "label": "v1",
-     "title": "Launch site",
-     "branch": "main",
-     "status": "LIVE",
-     "changed": "X button in the nav, Follow on X by the CA, CA reveals itself when the curve exists.",
-     "feedback": "don't worry about it",
-     "preview": "",
-     "commit": "004f584",
-     "date": "2026-12-16",
-     "commitMsg": "X button in the nav, Follow on X by the CA, handle in the footer",
-     "shots": {
-      "d": "img/v/corvin-v1-d.webp",
-      "fromLive": true,
-      "m": "img/v/corvin-v1-m.webp"
-     }
-    }
-   ],
-   "latest": "2026-12-16"
-  },
-  {
    "id": "babycate",
    "name": "Baby Cate",
    "ticker": "$BABYCATE",
    "ring": "archive",
    "status": "done",
-   "pitch": "Holder payout engine. Only current holders get paid.",
+   "pitch": "Every ten minutes the fees buy $CATE for holders and $BABYCATE for the top Cate wallets.",
    "domain": "babycate.online",
    "preview": "",
    "live": {
     "d": "img/live/babycate-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/babycate-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/babycate-m.webp",
+    "f": "img/live/babycate-f.webp",
+    "fh": 4864
    },
-   "color": "#c9ab71",
+   "color": "#c9ab70",
    "logo": "img/logo/babycate.webp",
    "versions": [
     {
@@ -948,10 +947,12 @@
    "preview": "",
    "live": {
     "d": "img/live/albinomas-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/albinomas-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/albinomas-m.webp",
+    "f": "img/live/albinomas-f.webp",
+    "fh": 3836
    },
-   "color": "#532619",
+   "color": "#512519",
    "logo": "img/logo/albinomas.webp",
    "versions": [
     {
@@ -976,20 +977,95 @@
    "latest": "2026-12-13"
   },
   {
+   "id": "reason",
+   "name": "REASON",
+   "ticker": "",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Launchpad where every coin picks what its fees do with a dial.",
+   "domain": "",
+   "preview": "https://continad.github.io/reason-site/",
+   "live": {
+    "d": "img/live/reason-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/reason-m.webp",
+    "f": "img/live/reason-f.webp",
+    "fh": 2707
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/reason.svg",
+   "versions": [
+    {
+     "id": "v1-r1",
+     "label": "v1 r1",
+     "title": "Cobalt dial landing",
+     "branch": "",
+     "status": "retired",
+     "changed": "First build: cobalt dial hero with a rotating photographed knob, composer, reasons bento, story, rules, board.",
+     "feedback": "",
+     "preview": "",
+     "commit": "6a95cd8",
+     "date": "2026-12-17",
+     "commitMsg": "REASON landing r1: cobalt dial hero with rotating photographed knob, composer, reasons bento, story, rules, board",
+     "shots": {
+      "d": "img/v/reason-v1-r1-d.webp",
+      "m": "img/v/reason-v1-r1-m.webp"
+     }
+    },
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Dial landing, final pass",
+     "branch": "main",
+     "status": "retired",
+     "changed": "Rounds 2-4: photos settled to one field, composer in the fold, uniform reasons grid, empty-state receipts.",
+     "feedback": "this is not what a meme coin website would look like",
+     "preview": "https://continad.github.io/reason-site/",
+     "commit": "99765c2",
+     "date": "2026-12-17",
+     "commitMsg": "Final pass: settle every photo to the exact field (no hard shadow edges), objects 1.3x on one baseline, empty-state receipt rows, sized story window, active dia",
+     "shots": {
+      "d": "img/v/reason-v1-d.webp",
+      "m": "img/v/reason-v1-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Real launchpad app",
+     "branch": "",
+     "status": "preview",
+     "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
+     "feedback": "blanda.fun is what a launchpad looks like",
+     "preview": "https://continad.github.io/reason-site/",
+     "commit": "",
+     "date": "2026-12-17",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/reason-v2-d.webp",
+      "m": "img/v/reason-v2-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-17"
+  },
+  {
    "id": "bitmas",
    "name": "BITMAS",
    "ticker": "$BITMAS",
    "ring": "archive",
    "status": "off",
-   "pitch": "WBTC to holders every Bitcoin block. Turned off 12-15.",
+   "pitch": "Santa pays every holder, every Bitcoin block, in real BTC. Switched off after Christmas week.",
    "domain": "",
    "preview": "https://continad.github.io/bitmas-site/",
    "live": {
     "d": "img/live/bitmas-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/bitmas-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/bitmas-m.webp",
+    "f": "img/live/bitmas-f.webp",
+    "fh": 4639
    },
-   "color": "#3ba9f1",
+   "color": "#249bee",
    "logo": "img/logo/bitmas.webp",
    "versions": [
     {
@@ -1024,8 +1100,10 @@
    "preview": "https://continad.github.io/tipjar-site/",
    "live": {
     "d": "img/live/tipjar-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/tipjar-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/tipjar-m.webp",
+    "f": "img/live/tipjar-f.webp",
+    "fh": 3806
    },
    "color": "#053f77",
    "logo": "img/logo/tipjar.webp",
@@ -1062,8 +1140,10 @@
    "preview": "https://continad.github.io/warden-site/",
    "live": {
     "d": "img/live/warden-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/warden-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/warden-m.webp",
+    "f": "img/live/warden-f.webp",
+    "fh": 4270
    },
    "color": "#8a8f98",
    "logo": "img/logo/warden.webp",
@@ -1117,8 +1197,10 @@
    "preview": "https://continad.github.io/incubator-site/",
    "live": {
     "d": "img/live/incubator-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/incubator-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/incubator-m.webp",
+    "f": "img/live/incubator-f.webp",
+    "fh": 4393
    },
    "color": "#8a8f98",
    "logo": "img/logo/incubator.svg",
@@ -1172,7 +1254,7 @@
    "preview": "https://continad.github.io/swarm-samples-site/",
    "live": {
     "d": "img/live/swarm-samples-d.webp",
-    "at": "2026-12-17",
+    "at": "2026-12-21",
     "m": "img/live/swarm-samples-m.webp"
    },
    "color": "#8a8f98",
@@ -1205,15 +1287,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Solana Wrapped for any wallet.",
+   "pitch": "Paste a Solana wallet, get your year on pump.fun as a graded holo card.",
    "domain": "",
    "preview": "https://continad.github.io/wrapped-site/",
    "live": {
     "d": "img/live/wrapped-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/wrapped-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/wrapped-m.webp",
+    "f": "img/live/wrapped-f.webp",
+    "fh": 1273
    },
-   "color": "#43342d",
+   "color": "#352c24",
    "logo": null,
    "versions": [
     {
@@ -1243,15 +1327,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "A swarm of AI agents builds a game in public. No volume, they strike.",
    "domain": "",
    "preview": "https://continad.github.io/push-site/",
    "live": {
     "d": "img/live/push-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/push-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/push-m.webp",
+    "f": "img/live/push-f.webp",
+    "fh": 3637
    },
-   "color": "#79533b",
+   "color": "#3f2924",
    "logo": null,
    "versions": [
     {
@@ -1281,13 +1367,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Share your link. Every wallet that comes through it pays you a cut of the fees.",
    "domain": "",
    "preview": "https://continad.github.io/plug-site/",
    "live": {
     "d": "img/live/plug-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/plug-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/plug-m.webp",
+    "f": "img/live/plug-f.webp",
+    "fh": 3206
    },
    "color": "#2341f2",
    "logo": "img/logo/plug.webp",
@@ -1319,15 +1407,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Thirty web effects, each one live on the page, with notes on when to use them.",
    "domain": "",
    "preview": "https://continad.github.io/moves-site/",
    "live": {
     "d": "img/live/moves-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/moves-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/moves-m.webp",
+    "f": "img/live/moves-f.webp",
+    "fh": 5500
    },
-   "color": "#2b36eb",
+   "color": "#222ddd",
    "logo": null,
    "versions": [
     {
@@ -1357,13 +1447,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "A program with a wallet. Trading fees buy its compute, everything it does is public.",
    "domain": "",
    "preview": "https://continad.github.io/self-site/",
    "live": {
     "d": "img/live/self-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/self-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/self-m.webp",
+    "f": "img/live/self-f.webp",
+    "fh": 5500
    },
    "color": "#8a8f98",
    "logo": null,
@@ -1395,13 +1487,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Fees rent Bitcoin hashrate and solo-mine for a whole block, with live odds.",
    "domain": "",
    "preview": "https://continad.github.io/lottoblock-site/",
    "live": {
     "d": "img/live/lottoblock-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/lottoblock-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/lottoblock-m.webp",
+    "f": "img/live/lottoblock-f.webp",
+    "fh": 5500
    },
    "color": "#372814",
    "logo": "img/logo/lottoblock.webp",
@@ -1433,13 +1527,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "The coin pays the holders who post about it, scored by real engagement.",
    "domain": "",
    "preview": "https://continad.github.io/shillpay-site/",
    "live": {
     "d": "img/live/shillpay-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/shillpay-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/shillpay-m.webp",
+    "f": "img/live/shillpay-f.webp",
+    "fh": 5500
    },
    "color": "#ebca56",
    "logo": "img/logo/shillpay.webp",
@@ -1471,15 +1567,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Creator fees pay real clippers per 1,000 verified views.",
    "domain": "",
    "preview": "https://continad.github.io/clipfarm-site/",
    "live": {
     "d": "img/live/clipfarm-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/clipfarm-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/clipfarm-m.webp",
+    "f": "img/live/clipfarm-f.webp",
+    "fh": 5500
    },
-   "color": "#3c2823",
+   "color": "#a06756",
    "logo": "img/logo/clipfarm.svg",
    "versions": [
     {
@@ -1509,15 +1607,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Fees fill a stunt fund, holders vote, and the stunt happens on camera.",
    "domain": "",
    "preview": "https://continad.github.io/stunt-site/",
    "live": {
     "d": "img/live/stunt-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/stunt-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/stunt-m.webp",
+    "f": "img/live/stunt-f.webp",
+    "fh": 5500
    },
-   "color": "#0f2d3a",
+   "color": "#20414c",
    "logo": null,
    "versions": [
     {
@@ -1547,15 +1647,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Creator fees buy real ads: digital billboards, boosts and labelled posts.",
    "domain": "",
    "preview": "https://continad.github.io/billboard-site/",
    "live": {
     "d": "img/live/billboard-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/billboard-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/billboard-m.webp",
+    "f": "img/live/billboard-f.webp",
+    "fh": 5500
    },
-   "color": "#142d3c",
+   "color": "#152f3f",
    "logo": null,
    "versions": [
     {
@@ -1585,15 +1687,17 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "Launch a coin for any local shop from its Maps link. The shop keeps 80% of the fees.",
    "domain": "",
    "preview": "https://continad.github.io/patron-site/",
    "live": {
     "d": "img/live/patron-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/patron-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/patron-m.webp",
+    "f": "img/live/patron-f.webp",
+    "fh": 5500
    },
-   "color": "#a5c8e6",
+   "color": "#a4c9eb",
    "logo": "img/logo/patron.svg",
    "versions": [
     {
@@ -1623,13 +1727,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "A coin with a GitHub task in it. Fees fill the pot, whoever ships it takes it.",
    "domain": "",
    "preview": "https://continad.github.io/bounty-site/",
    "live": {
     "d": "img/live/bounty-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/bounty-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/bounty-m.webp",
+    "f": "img/live/bounty-f.webp",
+    "fh": 2638
    },
    "color": "#8a8f98",
    "logo": "img/logo/bounty.svg",
@@ -1661,13 +1767,15 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "The dev locks a SOL bond. Sell inside the bond period and it goes to holders.",
    "domain": "",
    "preview": "https://continad.github.io/bonded-site/",
    "live": {
     "d": "img/live/bonded-d.webp",
-    "at": "2026-12-17",
-    "m": "img/live/bonded-m.webp"
+    "at": "2026-12-21",
+    "m": "img/live/bonded-m.webp",
+    "f": "img/live/bonded-f.webp",
+    "fh": 2104
    },
    "color": "#8a8f98",
    "logo": "img/logo/bonded.svg",
@@ -1699,12 +1807,12 @@
    "ticker": "",
    "ring": "archive",
    "status": "experiment",
-   "pitch": "Coin site experiment.",
+   "pitch": "A live 3D city of every holder. Buys add floors, sells take them off.",
    "domain": "",
    "preview": "https://continad.github.io/bagtown-site/",
    "live": {
     "d": "img/live/bagtown-d.webp",
-    "at": "2026-12-17",
+    "at": "2026-12-21",
     "m": "img/live/bagtown-m.webp"
    },
    "color": "#8a8f98",
@@ -1730,6 +1838,262 @@
     }
    ],
    "latest": "2026-12-10"
+  },
+  {
+   "id": "comp",
+   "name": "COMP",
+   "ticker": "$COMP",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Free AI, paid by trading fees. It's comped.",
+   "domain": "",
+   "preview": "https://continad.github.io/comp-site/",
+   "live": {
+    "d": "img/live/comp-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/comp-m.webp",
+    "f": "img/live/comp-f.webp",
+    "fh": 1608
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/comp.svg",
+   "versions": [
+    {
+     "id": "tab",
+     "label": "v1",
+     "title": "$TAB studio",
+     "branch": "",
+     "status": "retired",
+     "changed": "First cut as $TAB: a working studio on the Compute engine with real example outputs.",
+     "feedback": "",
+     "preview": "https://continad.github.io/tab-site/",
+     "commit": "",
+     "date": "2026-12-20",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/comp-tab-d.webp",
+      "fromLive": true,
+      "m": "img/v/comp-tab-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Clean app shell",
+     "branch": "",
+     "status": "preview",
+     "changed": "Renamed to $COMP. Sidebar app with four views, a pinned pool rail, light theme.",
+     "feedback": "",
+     "preview": "https://continad.github.io/comp-site/",
+     "commit": "",
+     "date": "2026-12-21",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/comp-v2-d.webp",
+      "fromLive": true,
+      "m": "img/v/comp-v2-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
+  },
+  {
+   "id": "lookout",
+   "name": "LOOKOUT",
+   "ticker": "$LOOKOUT",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Checks every new pump.fun launch in 15 seconds: dev record, bundles, holders, mint.",
+   "domain": "",
+   "preview": "https://continad.github.io/lookout-site/",
+   "live": {
+    "d": "img/live/lookout-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/lookout-m.webp",
+    "f": "img/live/lookout-f.webp",
+    "fh": 3138
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/lookout.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Watch log",
+     "branch": "",
+     "status": "preview",
+     "changed": "Live scan of new launches, six checks each, read straight from chain.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-18",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/lookout-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/lookout-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "id": "riff",
+   "name": "RIFF",
+   "ticker": "$RIFF",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Every meme is a coin. Remix one and the original gets paid.",
+   "domain": "",
+   "preview": "https://continad.github.io/riff-site/",
+   "live": {
+    "d": "img/live/riff-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/riff-m.webp",
+    "f": "img/live/riff-f.webp",
+    "fh": 2644
+   },
+   "color": "#2e3846",
+   "logo": "img/logo/riff.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Meme feed",
+     "branch": "",
+     "status": "preview",
+     "changed": "Feed, remix editor and the 70/20/5/5 split tree.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-18",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/riff-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/riff-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "id": "skip",
+   "name": "SKIP",
+   "ticker": "$SKIP",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Talk to a random holder of the same coin. Text or voice. Skip anytime.",
+   "domain": "",
+   "preview": "https://continad.github.io/skip-site/",
+   "live": {
+    "d": "img/live/skip-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/skip-m.webp",
+    "f": "img/live/skip-f.webp",
+    "fh": 2568
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/skip.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Random holder chat",
+     "branch": "",
+     "status": "preview",
+     "changed": "Matchmaking per coin, bag bands, push-to-talk, the big Skip key.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-18",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/skip-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/skip-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "id": "swipe",
+   "name": "Swipe",
+   "ticker": "",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Swipe through live memecoins and paper trade them.",
+   "domain": "",
+   "preview": "https://continad.github.io/swipe-site/",
+   "live": {
+    "d": "img/live/swipe-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/swipe-m.webp"
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/swipe.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Swipe feed",
+     "branch": "",
+     "status": "preview",
+     "changed": "Live coins from DexScreener, paper trading only.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-17",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/swipe-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/swipe-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-17"
+  },
+  {
+   "id": "trencharena",
+   "name": "TrenchArena",
+   "ticker": "",
+   "ring": "active",
+   "status": "client",
+   "pitch": "Client job: a game lobby rebuild of trencharena.dev with a live trading terminal.",
+   "domain": "",
+   "preview": "https://continad.github.io/trencharena-site/",
+   "live": {
+    "d": "img/live/trencharena-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/trencharena-m.webp",
+    "f": "img/live/trencharena-f.webp",
+    "fh": 1497
+   },
+   "color": "#400e0b",
+   "logo": "img/logo/trencharena.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Client rebuild",
+     "branch": "",
+     "status": "client",
+     "changed": "Live terminal from PumpPortal and DexScreener, no made-up numbers.",
+     "feedback": "",
+     "preview": "",
+     "commit": "",
+     "date": "2026-12-17",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/trencharena-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/trencharena-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-17"
   }
  ]
 }
