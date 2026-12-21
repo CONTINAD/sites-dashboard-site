@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-21 11:26 UTC",
+ "generated": "2026-12-21 22:32 UTC",
  "sites": [
   {
    "id": "vram",
@@ -2162,9 +2162,9 @@
      "changed": "In-browser uploader + live coin page with hold-to-pull vault (Hokusai CC0 sample), Magic Eden example board, MPL-Hybrid program window, risks, CA panel. 4 critic rounds.",
      "feedback": "",
      "preview": "https://continad.github.io/pull-site/",
-     "commit": "100fe4f",
+     "commit": "76e7760",
      "date": "2026-12-21",
-     "commitMsg": "Chart marker in ink",
+     "commitMsg": "Seal edition number at 10.5px in the wallet",
      "shots": {
       "d": "img/v/pull-v1-d.webp",
       "m": "img/v/pull-v1-m.webp"
@@ -2207,6 +2207,46 @@
      "shots": {
       "d": "img/v/skin-v1-d.webp",
       "m": "img/v/skin-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
+  },
+  {
+   "id": "spawn",
+   "name": "SPAWN",
+   "ticker": "SPAWN",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Opus reads the news and launches a coin on it every hour. Holders get a share of each one.",
+   "domain": "",
+   "preview": "https://continad.github.io/spawn-site/",
+   "live": {
+    "d": "img/live/spawn-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/spawn-m.webp",
+    "f": "img/live/spawn-f.webp",
+    "fh": 4439
+   },
+   "color": "#ff93c4",
+   "logo": "img/logo/spawn.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Clock hero and hand-drawn coins",
+     "branch": "",
+     "status": "preview",
+     "changed": "Live news wire, eight coins drawn by Opus, a clock that gets wider as the hour runs out, coins you can throw around.",
+     "feedback": "",
+     "preview": "https://continad.github.io/spawn-site/",
+     "commit": "",
+     "date": "2026-12-21",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/spawn-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/spawn-v1-m.webp"
      }
     }
    ],
