@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-21 05:45 UTC",
+ "generated": "2026-12-21 11:26 UTC",
  "sites": [
   {
    "id": "vram",
@@ -1853,10 +1853,10 @@
     "at": "2026-12-21",
     "m": "img/live/comp-m.webp",
     "f": "img/live/comp-f.webp",
-    "fh": 1608
+    "fh": 2259
    },
-   "color": "#8a8f98",
-   "logo": "img/logo/comp.svg",
+   "color": "#3b0f0b",
+   "logo": "img/logo/comp.webp",
    "versions": [
     {
      "id": "tab",
@@ -2094,6 +2094,123 @@
     }
    ],
    "latest": "2026-12-17"
+  },
+  {
+   "id": "episode",
+   "name": "EPISODE",
+   "ticker": "EPISODE",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Launchpad for characters whose trading fees pay for their next episode, posted with the bill.",
+   "domain": "",
+   "preview": "https://continad.github.io/episode-site/",
+   "live": {
+    "d": "img/live/episode-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/episode-m.webp",
+    "f": "img/live/episode-f.webp",
+    "fh": 3617
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/episode.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "TV-guide lineup launchpad",
+     "branch": "main",
+     "status": "preview",
+     "changed": "Player with budget scrubber + lineup of 8 real character coins, 24h guide, CLAUDIA film wall, composer, CA panel. 4 critic rounds.",
+     "feedback": "",
+     "preview": "https://continad.github.io/episode-site/",
+     "commit": "6ecb7cc",
+     "date": "2026-12-21",
+     "commitMsg": "EPISODE: critic rounds 2-4 fixes (composer card, guide, story, player fills strip, phone logo grid + sticky CTA, search)",
+     "shots": {
+      "d": "img/v/episode-v1-d.webp",
+      "m": "img/v/episode-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
+  },
+  {
+   "id": "pull",
+   "name": "PULL",
+   "ticker": "PULL",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Upload a collection, it trades as one pump.fun coin; hold enough and pull a specific piece out of an MPL-Hybrid vault.",
+   "domain": "",
+   "preview": "https://continad.github.io/pull-site/",
+   "live": {
+    "d": "img/live/pull-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/pull-m.webp",
+    "f": "img/live/pull-f.webp",
+    "fh": 3629
+   },
+   "color": "#967767",
+   "logo": "img/logo/pull.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Gallery NFT-collection launchpad",
+     "branch": "main",
+     "status": "preview",
+     "changed": "In-browser uploader + live coin page with hold-to-pull vault (Hokusai CC0 sample), Magic Eden example board, MPL-Hybrid program window, risks, CA panel. 4 critic rounds.",
+     "feedback": "",
+     "preview": "https://continad.github.io/pull-site/",
+     "commit": "100fe4f",
+     "date": "2026-12-21",
+     "commitMsg": "Chart marker in ink",
+     "shots": {
+      "d": "img/v/pull-v1-d.webp",
+      "m": "img/v/pull-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
+  },
+  {
+   "id": "skin",
+   "name": "SKIN",
+   "ticker": "SKIN",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Launchpad where devs lock a SOL bond. Sell early, and holders take it.",
+   "domain": "",
+   "preview": "https://continad.github.io/skin-site/",
+   "live": {
+    "d": "img/live/skin-d.webp",
+    "at": "2026-12-21",
+    "m": "img/live/skin-m.webp",
+    "f": "img/live/skin-f.webp",
+    "fh": 3193
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/skin.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Dev bond launchpad app",
+     "branch": "",
+     "status": "preview",
+     "changed": "First build: bond composer with hold-to-lock, example board of real pump.fun coins with real dev exits read from Solana, what-if slash calculator, escrow design.",
+     "feedback": "",
+     "preview": "https://continad.github.io/skin-site/",
+     "commit": "8f16cfd",
+     "date": "2026-12-21",
+     "commitMsg": "SKIN r5: day-cell bond slip, honest funnel denominator, plain receipt line, one-line whole curve",
+     "shots": {
+      "d": "img/v/skin-v1-d.webp",
+      "m": "img/v/skin-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
   }
  ]
 }
