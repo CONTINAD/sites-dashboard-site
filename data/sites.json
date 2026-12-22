@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-22 06:31 UTC",
+ "generated": "2026-12-22 06:46 UTC",
  "sites": [
   {
    "id": "comp",
@@ -2028,10 +2028,10 @@
    "preview": "https://continad.github.io/swipe-site/",
    "live": {
     "d": "img/live/swipe-d.webp",
-    "at": "2026-12-21",
+    "at": "2026-12-22",
     "m": "img/live/swipe-m.webp"
    },
-   "color": "#8a8f98",
+   "color": "#1e3248",
    "logo": "img/logo/swipe.webp",
    "versions": [
     {
@@ -2190,7 +2190,7 @@
     "fh": 3193
    },
    "color": "#8a8f98",
-   "logo": "img/logo/skin.svg",
+   "logo": "img/logo/skin.webp",
    "versions": [
     {
      "id": "v1",
@@ -2229,7 +2229,7 @@
     "fh": 3789
    },
    "color": "#ab664a",
-   "logo": "img/logo/spawn.svg",
+   "logo": "img/logo/spawn.webp",
    "versions": [
     {
      "id": "v2",
