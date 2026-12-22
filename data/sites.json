@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-22 08:37 UTC",
+ "generated": "2026-12-22 11:38 UTC",
  "sites": [
   {
    "id": "comp",
@@ -250,7 +250,7 @@
     "at": "2026-12-22",
     "m": "img/live/reason-m.webp",
     "f": "img/live/reason-f.webp",
-    "fh": 2299
+    "fh": 2169
    },
    "color": "#8a8f98",
    "logo": "img/logo/reason.webp",
@@ -294,7 +294,7 @@
      "label": "v2",
      "title": "Real launchpad app",
      "branch": "",
-     "status": "preview",
+     "status": "retired",
      "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
      "feedback": "blanda.fun is what a launchpad looks like",
      "preview": "https://continad.github.io/reason-site/",
@@ -305,9 +305,27 @@
       "d": "img/v/reason-v2-d.webp",
       "m": "img/v/reason-v2-m.webp"
      }
+    },
+    {
+     "id": "v3",
+     "label": "v3",
+     "title": "Clearer launch flow",
+     "branch": "",
+     "status": "preview",
+     "changed": "Easier to follow from picking a reason to launching, broken pieces fixed.",
+     "feedback": "",
+     "preview": "",
+     "commit": "a751021",
+     "date": "2026-12-22",
+     "commitMsg": "Real pump.fun fee for each coin's size",
+     "shots": {
+      "d": "img/v/reason-v3-d.webp",
+      "fromLive": true,
+      "m": "img/v/reason-v3-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-22"
   },
   {
    "id": "compute",
@@ -658,9 +676,9 @@
     "at": "2026-12-22",
     "m": "img/live/open-m.webp",
     "f": "img/live/open-f.webp",
-    "fh": 1790
+    "fh": 1805
    },
-   "color": "#8a8f98",
+   "color": "#14274c",
    "logo": "img/logo/open.webp",
    "versions": [
     {
@@ -719,7 +737,7 @@
      "label": "v4",
      "title": "After-hours stock board",
      "branch": "app-v4",
-     "status": "LIVE",
+     "status": "retired",
      "changed": "Live after-hours stock board with a logo hero, real-company ranking, live movers cluster.",
      "feedback": "",
      "preview": "",
@@ -730,9 +748,27 @@
       "d": "img/v/open-v4-d.webp",
       "m": "img/v/open-v4-m.webp"
      }
+    },
+    {
+     "id": "v5",
+     "label": "v5",
+     "title": "Simpler board",
+     "branch": "",
+     "status": "LIVE",
+     "changed": "Easier to read, broken pieces fixed.",
+     "feedback": "",
+     "preview": "",
+     "commit": "e92de05",
+     "date": "2026-12-22",
+     "commitMsg": "Status page: price source links open a real answer",
+     "shots": {
+      "d": "img/v/open-v5-d.webp",
+      "fromLive": true,
+      "m": "img/v/open-v5-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-22"
   },
   {
    "id": "even",
@@ -894,9 +930,9 @@
     "at": "2026-12-22",
     "m": "img/live/slice-m.webp",
     "f": "img/live/slice-f.webp",
-    "fh": 2542
+    "fh": 2924
    },
-   "color": "#8a8f98",
+   "color": "#f3b584",
    "logo": "img/logo/slice.webp",
    "versions": [
     {
@@ -938,7 +974,7 @@
      "label": "v1.1",
      "title": "Dark field",
      "branch": "dark-1217",
-     "status": "LIVE",
+     "status": "retired",
      "changed": "Dark field on every page: landing, app, receipts and 404.",
      "feedback": "",
      "preview": "",
@@ -949,9 +985,45 @@
       "d": "img/v/slice-dark-1217-d.webp",
       "m": "img/v/slice-dark-1217-m.webp"
      }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Simpler page",
+     "branch": "",
+     "status": "LIVE",
+     "changed": "The page explains itself in fewer steps.",
+     "feedback": "",
+     "preview": "",
+     "commit": "83694da",
+     "date": "2026-12-22",
+     "commitMsg": "App: balance card fits every width, expiry always shown once",
+     "shots": {
+      "d": "img/v/slice-v2-d.webp",
+      "fromLive": true,
+      "m": "img/v/slice-v2-m.webp"
+     }
+    },
+    {
+     "id": "v2-glass",
+     "label": "v2.1",
+     "title": "Glass pass",
+     "branch": "",
+     "status": "preview",
+     "changed": "Glass panels and more working controls as you scroll.",
+     "feedback": "",
+     "preview": "https://continad.github.io/slice-site/",
+     "commit": "19933e5",
+     "date": "2026-12-22",
+     "commitMsg": "SLICE glass: rules always show the loss line, Pause stops everything, glass keys and edges, clearer paid pieces",
+     "shots": {
+      "d": "img/v/slice-v2-glass-d.webp",
+      "fromLive": true,
+      "m": "img/v/slice-v2-glass-m.webp"
+     }
     }
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-22"
   },
   {
    "id": "widget",
@@ -1938,6 +2010,46 @@
    "latest": "2026-12-18"
   },
   {
+   "id": "hired",
+   "name": "HIRED",
+   "ticker": "$HIRED",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Sixty seconds with an AI boss. Get hired and the fees pay you by the second.",
+   "domain": "",
+   "preview": "https://continad.github.io/hired-site/",
+   "live": {
+    "d": "img/live/hired-d.webp",
+    "at": "2026-12-22",
+    "m": "img/live/hired-m.webp",
+    "f": "img/live/hired-f.webp",
+    "fh": 2812
+   },
+   "color": "#ff9cc4",
+   "logo": "img/logo/hired.webp",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "The interview",
+     "branch": "",
+     "status": "preview",
+     "changed": "A real call with an AI boss, a verdict, and a practice day to look through.",
+     "feedback": "",
+     "preview": "",
+     "commit": "38a36b6",
+     "date": "2026-12-22",
+     "commitMsg": "Critic round 2: first question is always ours, decide early, dropped-line copy, new practice day",
+     "shots": {
+      "d": "img/v/hired-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/hired-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-22"
+  },
+  {
    "id": "riff",
    "name": "RIFF",
    "ticker": "$RIFF",
@@ -1951,9 +2063,9 @@
     "at": "2026-12-22",
     "m": "img/live/riff-m.webp",
     "f": "img/live/riff-f.webp",
-    "fh": 1983
+    "fh": 2874
    },
-   "color": "#1b283b",
+   "color": "#ff5c70",
    "logo": "img/logo/riff.webp",
    "versions": [
     {
@@ -1961,7 +2073,7 @@
      "label": "v1",
      "title": "Meme feed",
      "branch": "",
-     "status": "preview",
+     "status": "retired",
      "changed": "Feed, remix editor and the 70/20/5/5 split tree.",
      "feedback": "",
      "preview": "",
@@ -1970,12 +2082,29 @@
      "commitMsg": "",
      "shots": {
       "d": "img/v/riff-v1-d.webp",
-      "fromLive": true,
       "m": "img/v/riff-v1-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Meme maker first",
+     "branch": "",
+     "status": "preview",
+     "changed": "Rebuilt around a working meme maker: stickers, text, remix, and the split drawn out.",
+     "feedback": "",
+     "preview": "",
+     "commit": "e37acfc",
+     "date": "2026-12-22",
+     "commitMsg": "Critic round: saves stay in the browser, stickers follow the picture, handles stay reachable, no dev panel",
+     "shots": {
+      "d": "img/v/riff-v2-d.webp",
+      "fromLive": true,
+      "m": "img/v/riff-v2-m.webp"
      }
     }
    ],
-   "latest": "2026-12-18"
+   "latest": "2026-12-22"
   },
   {
    "id": "skip",
@@ -1991,9 +2120,9 @@
     "at": "2026-12-22",
     "m": "img/live/skip-m.webp",
     "f": "img/live/skip-f.webp",
-    "fh": 1860
+    "fh": 2808
    },
-   "color": "#8a8f98",
+   "color": "#d9121b",
    "logo": "img/logo/skip.webp",
    "versions": [
     {
@@ -2001,7 +2130,7 @@
      "label": "v1",
      "title": "Random holder chat",
      "branch": "",
-     "status": "preview",
+     "status": "retired",
      "changed": "Matchmaking per coin, bag bands, push-to-talk, the big Skip key.",
      "feedback": "",
      "preview": "",
@@ -2010,12 +2139,29 @@
      "commitMsg": "",
      "shots": {
       "d": "img/v/skip-v1-d.webp",
-      "fromLive": true,
       "m": "img/v/skip-v1-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "The page is the coin",
+     "branch": "",
+     "status": "preview",
+     "changed": "The page takes the coin's colour, one giant Skip key, scam filter you can try, voice only when both say yes.",
+     "feedback": "",
+     "preview": "",
+     "commit": "d821ae4",
+     "date": "2026-12-22",
+     "commitMsg": "Voice only once both say yes, blocks survive restarts, wider scam filter, phone fixes",
+     "shots": {
+      "d": "img/v/skip-v2-d.webp",
+      "fromLive": true,
+      "m": "img/v/skip-v2-m.webp"
      }
     }
    ],
-   "latest": "2026-12-18"
+   "latest": "2026-12-22"
   },
   {
    "id": "swipe",
