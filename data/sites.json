@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-22 07:15 UTC",
+ "generated": "2026-12-22 08:37 UTC",
  "sites": [
   {
    "id": "comp",
@@ -16,9 +16,9 @@
     "at": "2026-12-22",
     "m": "img/live/comp-m.webp",
     "f": "img/live/comp-f.webp",
-    "fh": 1946
+    "fh": 3563
    },
-   "color": "#472017",
+   "color": "#dc885d",
    "logo": "img/logo/comp.webp",
    "versions": [
     {
