@@ -1,7 +1,65 @@
 {
  "owner": "Cache",
- "generated": "2026-12-21 23:28 UTC",
+ "generated": "2026-12-22 06:31 UTC",
  "sites": [
+  {
+   "id": "comp",
+   "name": "COMPED",
+   "ticker": "$COMPED",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Free AI, paid by trading fees. It's comped.",
+   "domain": "",
+   "preview": "https://continad.github.io/comp-site/",
+   "live": {
+    "d": "img/live/comp-d.webp",
+    "at": "2026-12-22",
+    "m": "img/live/comp-m.webp",
+    "f": "img/live/comp-f.webp",
+    "fh": 1946
+   },
+   "color": "#472017",
+   "logo": "img/logo/comp.webp",
+   "versions": [
+    {
+     "id": "tab",
+     "label": "v1",
+     "title": "$TAB studio",
+     "branch": "",
+     "status": "retired",
+     "changed": "First cut as $TAB: a working studio on the Compute engine with real example outputs.",
+     "feedback": "",
+     "preview": "https://continad.github.io/tab-site/",
+     "commit": "",
+     "date": "2026-12-20",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/comp-tab-d.webp",
+      "fromLive": true,
+      "m": "img/v/comp-tab-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Clean app shell",
+     "branch": "",
+     "status": "preview",
+     "changed": "Renamed to $COMP. Sidebar app with four views, a pinned pool rail, light theme.",
+     "feedback": "",
+     "preview": "https://continad.github.io/comp-site/",
+     "commit": "",
+     "date": "2026-12-21",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/comp-v2-d.webp",
+      "fromLive": true,
+      "m": "img/v/comp-v2-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-21"
+  },
   {
    "id": "vram",
    "name": "VRAM",
@@ -177,6 +235,79 @@
     }
    ],
    "latest": "2026-12-18"
+  },
+  {
+   "id": "reason",
+   "name": "REASON",
+   "ticker": "",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Launchpad where every coin picks what its fees do with a dial.",
+   "domain": "",
+   "preview": "https://continad.github.io/reason-site/",
+   "live": {
+    "d": "img/live/reason-d.webp",
+    "at": "2026-12-22",
+    "m": "img/live/reason-m.webp",
+    "f": "img/live/reason-f.webp",
+    "fh": 2299
+   },
+   "color": "#8a8f98",
+   "logo": "img/logo/reason.svg",
+   "versions": [
+    {
+     "id": "v1-r1",
+     "label": "v1 r1",
+     "title": "Cobalt dial landing",
+     "branch": "",
+     "status": "retired",
+     "changed": "First build: cobalt dial hero with a rotating photographed knob, composer, reasons bento, story, rules, board.",
+     "feedback": "",
+     "preview": "",
+     "commit": "6a95cd8",
+     "date": "2026-12-17",
+     "commitMsg": "REASON landing r1: cobalt dial hero with rotating photographed knob, composer, reasons bento, story, rules, board",
+     "shots": {
+      "d": "img/v/reason-v1-r1-d.webp",
+      "m": "img/v/reason-v1-r1-m.webp"
+     }
+    },
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Dial landing, final pass",
+     "branch": "main",
+     "status": "retired",
+     "changed": "Rounds 2-4: photos settled to one field, composer in the fold, uniform reasons grid, empty-state receipts.",
+     "feedback": "this is not what a meme coin website would look like",
+     "preview": "https://continad.github.io/reason-site/",
+     "commit": "99765c2",
+     "date": "2026-12-17",
+     "commitMsg": "Final pass: settle every photo to the exact field (no hard shadow edges), objects 1.3x on one baseline, empty-state receipt rows, sized story window, active dia",
+     "shots": {
+      "d": "img/v/reason-v1-d.webp",
+      "m": "img/v/reason-v1-m.webp"
+     }
+    },
+    {
+     "id": "v2",
+     "label": "v2",
+     "title": "Real launchpad app",
+     "branch": "",
+     "status": "preview",
+     "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
+     "feedback": "blanda.fun is what a launchpad looks like",
+     "preview": "https://continad.github.io/reason-site/",
+     "commit": "",
+     "date": "2026-12-17",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/reason-v2-d.webp",
+      "m": "img/v/reason-v2-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-17"
   },
   {
    "id": "compute",
@@ -977,79 +1108,6 @@
    "latest": "2026-12-13"
   },
   {
-   "id": "reason",
-   "name": "REASON",
-   "ticker": "",
-   "ring": "active",
-   "status": "preview",
-   "pitch": "Launchpad where every coin picks what its fees do with a dial.",
-   "domain": "",
-   "preview": "https://continad.github.io/reason-site/",
-   "live": {
-    "d": "img/live/reason-d.webp",
-    "at": "2026-12-21",
-    "m": "img/live/reason-m.webp",
-    "f": "img/live/reason-f.webp",
-    "fh": 2707
-   },
-   "color": "#8a8f98",
-   "logo": "img/logo/reason.svg",
-   "versions": [
-    {
-     "id": "v1-r1",
-     "label": "v1 r1",
-     "title": "Cobalt dial landing",
-     "branch": "",
-     "status": "retired",
-     "changed": "First build: cobalt dial hero with a rotating photographed knob, composer, reasons bento, story, rules, board.",
-     "feedback": "",
-     "preview": "",
-     "commit": "6a95cd8",
-     "date": "2026-12-17",
-     "commitMsg": "REASON landing r1: cobalt dial hero with rotating photographed knob, composer, reasons bento, story, rules, board",
-     "shots": {
-      "d": "img/v/reason-v1-r1-d.webp",
-      "m": "img/v/reason-v1-r1-m.webp"
-     }
-    },
-    {
-     "id": "v1",
-     "label": "v1",
-     "title": "Dial landing, final pass",
-     "branch": "main",
-     "status": "retired",
-     "changed": "Rounds 2-4: photos settled to one field, composer in the fold, uniform reasons grid, empty-state receipts.",
-     "feedback": "this is not what a meme coin website would look like",
-     "preview": "https://continad.github.io/reason-site/",
-     "commit": "99765c2",
-     "date": "2026-12-17",
-     "commitMsg": "Final pass: settle every photo to the exact field (no hard shadow edges), objects 1.3x on one baseline, empty-state receipt rows, sized story window, active dia",
-     "shots": {
-      "d": "img/v/reason-v1-d.webp",
-      "m": "img/v/reason-v1-m.webp"
-     }
-    },
-    {
-     "id": "v2",
-     "label": "v2",
-     "title": "Real launchpad app",
-     "branch": "",
-     "status": "preview",
-     "changed": "Rebuilt as a real launchpad app: example board of real coins, dev 5% max.",
-     "feedback": "blanda.fun is what a launchpad looks like",
-     "preview": "https://continad.github.io/reason-site/",
-     "commit": "",
-     "date": "2026-12-17",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/reason-v2-d.webp",
-      "m": "img/v/reason-v2-m.webp"
-     }
-    }
-   ],
-   "latest": "2026-12-17"
-  },
-  {
    "id": "bitmas",
    "name": "BITMAS",
    "ticker": "$BITMAS",
@@ -1840,64 +1898,6 @@
    "latest": "2026-12-10"
   },
   {
-   "id": "comp",
-   "name": "COMP",
-   "ticker": "$COMP",
-   "ring": "active",
-   "status": "preview",
-   "pitch": "Free AI, paid by trading fees. It's comped.",
-   "domain": "",
-   "preview": "https://continad.github.io/comp-site/",
-   "live": {
-    "d": "img/live/comp-d.webp",
-    "at": "2026-12-21",
-    "m": "img/live/comp-m.webp",
-    "f": "img/live/comp-f.webp",
-    "fh": 2259
-   },
-   "color": "#3b0f0b",
-   "logo": "img/logo/comp.webp",
-   "versions": [
-    {
-     "id": "tab",
-     "label": "v1",
-     "title": "$TAB studio",
-     "branch": "",
-     "status": "retired",
-     "changed": "First cut as $TAB: a working studio on the Compute engine with real example outputs.",
-     "feedback": "",
-     "preview": "https://continad.github.io/tab-site/",
-     "commit": "",
-     "date": "2026-12-20",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/comp-tab-d.webp",
-      "fromLive": true,
-      "m": "img/v/comp-tab-m.webp"
-     }
-    },
-    {
-     "id": "v2",
-     "label": "v2",
-     "title": "Clean app shell",
-     "branch": "",
-     "status": "preview",
-     "changed": "Renamed to $COMP. Sidebar app with four views, a pinned pool rail, light theme.",
-     "feedback": "",
-     "preview": "https://continad.github.io/comp-site/",
-     "commit": "",
-     "date": "2026-12-21",
-     "commitMsg": "",
-     "shots": {
-      "d": "img/v/comp-v2-d.webp",
-      "fromLive": true,
-      "m": "img/v/comp-v2-m.webp"
-     }
-    }
-   ],
-   "latest": "2026-12-21"
-  },
-  {
    "id": "lookout",
    "name": "LOOKOUT",
    "ticker": "$LOOKOUT",
@@ -1948,12 +1948,12 @@
    "preview": "https://continad.github.io/riff-site/",
    "live": {
     "d": "img/live/riff-d.webp",
-    "at": "2026-12-21",
+    "at": "2026-12-22",
     "m": "img/live/riff-m.webp",
     "f": "img/live/riff-f.webp",
-    "fh": 2644
+    "fh": 1983
    },
-   "color": "#2e3846",
+   "color": "#8a8f98",
    "logo": "img/logo/riff.svg",
    "versions": [
     {
