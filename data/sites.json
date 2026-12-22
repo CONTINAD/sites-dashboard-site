@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-22 11:38 UTC",
+ "generated": "2026-12-22 19:28 UTC",
  "sites": [
   {
    "id": "comp",
@@ -930,7 +930,7 @@
     "at": "2026-12-22",
     "m": "img/live/slice-m.webp",
     "f": "img/live/slice-f.webp",
-    "fh": 2924
+    "fh": 3156
    },
    "color": "#f3b584",
    "logo": "img/logo/slice.webp",
@@ -991,7 +991,7 @@
      "label": "v2",
      "title": "Simpler page",
      "branch": "",
-     "status": "LIVE",
+     "status": "retired",
      "changed": "The page explains itself in fewer steps.",
      "feedback": "",
      "preview": "",
@@ -1000,7 +1000,6 @@
      "commitMsg": "App: balance card fits every width, expiry always shown once",
      "shots": {
       "d": "img/v/slice-v2-d.webp",
-      "fromLive": true,
       "m": "img/v/slice-v2-m.webp"
      }
     },
@@ -1009,10 +1008,10 @@
      "label": "v2.1",
      "title": "Glass pass",
      "branch": "",
-     "status": "preview",
+     "status": "LIVE",
      "changed": "Glass panels and more working controls as you scroll.",
      "feedback": "",
-     "preview": "https://continad.github.io/slice-site/",
+     "preview": "",
      "commit": "19933e5",
      "date": "2026-12-22",
      "commitMsg": "SLICE glass: rules always show the loss line, Pause stops everything, glass keys and edges, clearer paid pieces",
@@ -2120,9 +2119,9 @@
     "at": "2026-12-22",
     "m": "img/live/skip-m.webp",
     "f": "img/live/skip-f.webp",
-    "fh": 2808
+    "fh": 2823
    },
-   "color": "#d9121b",
+   "color": "#c61c21",
    "logo": "img/logo/skip.webp",
    "versions": [
     {
@@ -2147,7 +2146,7 @@
      "label": "v2",
      "title": "The page is the coin",
      "branch": "",
-     "status": "preview",
+     "status": "retired",
      "changed": "The page takes the coin's colour, one giant Skip key, scam filter you can try, voice only when both say yes.",
      "feedback": "",
      "preview": "",
@@ -2156,8 +2155,25 @@
      "commitMsg": "Voice only once both say yes, blocks survive restarts, wider scam filter, phone fixes",
      "shots": {
       "d": "img/v/skip-v2-d.webp",
-      "fromLive": true,
       "m": "img/v/skip-v2-m.webp"
+     }
+    },
+    {
+     "id": "v3",
+     "label": "v3",
+     "title": "Everything is solid",
+     "branch": "",
+     "status": "preview",
+     "changed": "Logos, letters and the Skip key are lit 3D objects, and each coin is a room you can look into and fly through.",
+     "feedback": "",
+     "preview": "",
+     "commit": "bbe76ad",
+     "date": "2026-12-22",
+     "commitMsg": "Cut the solid logos along the picture's own outline and draw them at twice the size",
+     "shots": {
+      "d": "img/v/skip-v3-d.webp",
+      "fromLive": true,
+      "m": "img/v/skip-v3-m.webp"
      }
     }
    ],
