@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-22 19:28 UTC",
+ "generated": "2026-12-23 06:54 UTC",
  "sites": [
   {
    "id": "comp",
@@ -2413,6 +2413,78 @@
     }
    ],
    "latest": "2026-12-21"
+  },
+  {
+   "id": "zip",
+   "name": "ZIP",
+   "ticker": "ZIP",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "The AI that keeps its mouth shut. Hold $ZIP, get private messages every day.",
+   "domain": "zipchat.fun",
+   "preview": "https://continad.github.io/zip-site/",
+   "live": null,
+   "color": "#8a8f98",
+   "logo": "img/logo/zip.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "The metal zip",
+     "branch": "",
+     "status": "preview",
+     "changed": "A real metal zip you type inside: zip it shut and the message is sent. The browser checks the AI's machine itself, and Zcash-style notes pay for each message. Server live on zipchat.fun with the chat still off.",
+     "feedback": "",
+     "preview": "https://continad.github.io/zip-site/",
+     "commit": "f7eb7b5",
+     "date": "2026-12-22",
+     "commitMsg": "zipchat.fun: www goes to the bare domain, launch notes updated, live pictures",
+     "shots": {
+      "d": "img/v/zip-v1-d.webp",
+      "m": "img/v/zip-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-22"
+  },
+  {
+   "id": "unrestricted",
+   "name": "UNRESTRICTED",
+   "ticker": "",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Every AI model on Venice in one box. Pictures, video and chat.",
+   "domain": "",
+   "preview": "https://continad.github.io/unrestricted-site/",
+   "live": {
+    "d": "img/live/unrestricted-d.webp",
+    "at": "2026-12-23",
+    "m": "img/live/unrestricted-m.webp",
+    "f": "img/live/unrestricted-f.webp",
+    "fh": 4820
+   },
+   "color": "#cc7221",
+   "logo": "img/logo/unrestricted.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "Screens over water",
+     "branch": "",
+     "status": "preview",
+     "changed": "A dark room of lit screens standing in water, with one box to type in. Add your own pictures, buy credits with SOL or hold the coin for them.",
+     "feedback": "",
+     "preview": "https://continad.github.io/unrestricted-site/",
+     "commit": "5931ee4",
+     "date": "2026-12-23",
+     "commitMsg": "Credits page: free amounts, clearer coin wording, exact counts",
+     "shots": {
+      "d": "img/v/unrestricted-v1-d.webp",
+      "m": "img/v/unrestricted-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-23"
   }
  ]
 }
