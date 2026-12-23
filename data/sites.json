@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-23 06:54 UTC",
+ "generated": "2026-12-23 07:47 UTC",
  "sites": [
   {
    "id": "comp",
@@ -2425,7 +2425,7 @@
    "preview": "https://continad.github.io/zip-site/",
    "live": null,
    "color": "#8a8f98",
-   "logo": "img/logo/zip.svg",
+   "logo": "img/logo/zip.webp",
    "versions": [
     {
      "id": "v1",
@@ -2453,17 +2453,17 @@
    "ticker": "",
    "ring": "active",
    "status": "preview",
-   "pitch": "Every AI model on Venice in one box. Pictures, video and chat.",
-   "domain": "",
+   "pitch": "253 AI models in one box. Pictures, video and chat.",
+   "domain": "unrestricted.fun",
    "preview": "https://continad.github.io/unrestricted-site/",
    "live": {
     "d": "img/live/unrestricted-d.webp",
     "at": "2026-12-23",
     "m": "img/live/unrestricted-m.webp",
     "f": "img/live/unrestricted-f.webp",
-    "fh": 4820
+    "fh": 4967
    },
-   "color": "#cc7221",
+   "color": "#d5913d",
    "logo": "img/logo/unrestricted.svg",
    "versions": [
     {
@@ -2472,7 +2472,7 @@
      "title": "Screens over water",
      "branch": "",
      "status": "preview",
-     "changed": "A dark room of lit screens standing in water, with one box to type in. Add your own pictures, buy credits with SOL or hold the coin for them.",
+     "changed": "A dark room of lit screens standing in water, with one box to type in. Auto picks the model, and anything you make can be shared and remixed.",
      "feedback": "",
      "preview": "https://continad.github.io/unrestricted-site/",
      "commit": "5931ee4",
