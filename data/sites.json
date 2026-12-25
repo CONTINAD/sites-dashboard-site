@@ -1,6 +1,6 @@
 {
  "owner": "Cache",
- "generated": "2026-12-23 07:47 UTC",
+ "generated": "2026-12-25 07:23 UTC",
  "sites": [
   {
    "id": "comp",
@@ -2485,6 +2485,46 @@
     }
    ],
    "latest": "2026-12-23"
+  },
+  {
+   "id": "boing",
+   "name": "BOING",
+   "ticker": "$BOING",
+   "ring": "active",
+   "status": "preview",
+   "pitch": "Creator fees buy every dip and burn on the way up. Try it on any pump.fun coin.",
+   "domain": "",
+   "preview": "https://continad.github.io/boing-site/",
+   "live": {
+    "d": "img/live/boing-d.webp",
+    "at": "2026-12-25",
+    "m": "img/live/boing-m.webp",
+    "f": "img/live/boing-f.webp",
+    "fh": 2497
+   },
+   "color": "#935e53",
+   "logo": "img/logo/boing.svg",
+   "versions": [
+    {
+     "id": "v1",
+     "label": "v1",
+     "title": "The spring",
+     "branch": "",
+     "status": "preview",
+     "changed": "A lit steel spring you can press: it loads on every dip and fires on every climb. Paste any pump.fun coin and its real history plays through the rules. Tested on 71 real coins.",
+     "feedback": "",
+     "preview": "https://continad.github.io/boing-site/",
+     "commit": "",
+     "date": "2026-12-25",
+     "commitMsg": "",
+     "shots": {
+      "d": "img/v/boing-v1-d.webp",
+      "fromLive": true,
+      "m": "img/v/boing-v1-m.webp"
+     }
+    }
+   ],
+   "latest": "2026-12-25"
   }
  ]
 }
